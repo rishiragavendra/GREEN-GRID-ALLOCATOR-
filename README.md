@@ -1,5 +1,7 @@
 # Green Grid Allocator
 
+> This is a deployment copy. The main repository is [GreenGridAllocator](https://github.com/rishiragavendra/GreenGridAllocator).
+
 An interactive smart-grid dispatch simulator driven by **traditional machine
 learning**. Every simulated hour it forecasts city electricity demand and
 renewable availability, then dispatches the generation fleet in merit order —
